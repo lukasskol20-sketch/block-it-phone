@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block It Phone</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    color: gray;
+    font-size: 18px;
+}
+
+.section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 10%;
+    background: #f9f9f9;
+    align-items: center;
+}
+
+.text {
+    flex: 1;
+    padding: 20px;
+}
+
+.text h2 {
+    font-size: 28px;
+}
+
+.image {
+    flex: 1;
+    text-align: center;
+}
+
+.image img {
+    width: 300px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2ecc71;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Block It Phone
+</header>
+
+<div class="hero">
+<h1>Telefon budoucnosti</h1>
+<p>Modulární telefon, kde si můžeš vyměnit součástky kdykoliv chceš.</p>
+</div>
+
+<div class="section">
+<div class="text">
+<h2>Vyměnitelný fotoaparát</h2>
+<p>Chceš lepší foťák? Prostě ho vyměníš za 108Mpx modul.</p>
+<a href="#" class="button">Zobrazit varianty</a>
+</div>
+<div class="image">
+<img src="https://via.placeholder.com/300" alt="fotoaparat">
+</div>
+</div>
+
+<div class="section">
+<div class="image">
+<img src="https://via.placeholder.com/300" alt="baterie">
+</div>
+<div class="text">
+<h2>Vyměnitelná baterie</h2>
+<p>Když se ti vybije, jednoduše ji nacvakneš novou.</p>
+<a href="#" class="button">Zobrazit varianty</a>
+</div>
+</div>
+
+<footer>
+© 2026 Block It Phone – Školní projekt
+</footer>
+
+</body>
+</html>
